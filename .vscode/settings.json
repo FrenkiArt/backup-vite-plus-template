@@ -1,0 +1,37 @@
+{
+  "editor.formatOnSave": true,
+
+  // Oxlint/oxfmt — читать конфиг из vite.config.ts
+  "oxc.fmt.configPath": "./vite.config.ts",
+  "oxc.lint.configPath": "./vite.config.ts",
+
+  // Отключаем Prettier полностью
+  "prettier.enable": false,
+  "prettier.requireConfig": false,
+
+  // Отключаем ESLint
+  "eslint.enable": false,
+
+  // Не форматируем Nunjucks и HTML
+  "[nunjucks]": {
+    "editor.formatOnSave": false
+  },
+  "[html]": {
+    "editor.formatOnSave": false
+  },
+
+  // Твои полезные настройки
+  "files.eol": "\n",
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+
+  // Emmet для Nunjucks
+  "emmet.includeLanguages": {
+    "nunjucks": "html"
+  },
+  "emmet.variables": {
+    "lang": "ru"
+  }
+}

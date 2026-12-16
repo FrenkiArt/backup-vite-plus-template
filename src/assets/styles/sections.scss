@@ -1,0 +1,13 @@
+@import "mixins/index";
+
+.uni-sec {
+  @include block-pad-y($h2-font-size);
+
+  /* &:nth-of-type(odd) {
+    background-color: #ffffff;
+  } */
+}
+
+.hero-sec {
+  @include block-pad-y($h1-font-size);
+}

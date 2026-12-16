@@ -1,0 +1,21 @@
+[data-sticky-smart] {
+  background-color: #fffcfa;
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030;
+  transition:
+    transform 0.35s cubic-bezier(0, 0, 0.5, 1),
+    box-shadow 0.25s cubic-bezier(0, 0, 0.5, 1),
+    background-color 0.25s cubic-bezier(0, 0, 0.5, 1);
+
+  &.sticky-hidden {
+    transform: translateY(-100%);
+  }
+
+  &.sticky-shadow {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    background-color: var(--bs-body-bg, #ffffff);
+  }
+}

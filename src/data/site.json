@@ -1,0 +1,55 @@
+{
+  "logo": {
+    "link": "/",
+    "url": "/assets/svg/vite.svg",
+    "title": "Logo title",
+    "text": "Logo text"
+  },
+  "site_name": "Логотип?",
+  "phone": "+7 (123) 456-78-90",
+  "menu2": [
+    { "title": "Главная", "url": "/", "hidden": true },
+    { "title": "О нас", "url": "/about/" },
+    { "title": "Каталог", "url": "/catalog/" },
+    { "title": "Новости", "url": "/news/" },
+    { "title": "Все страницы", "url": "/all-elements/" },
+    { "title": "Контакты", "url": "/contacts/" },
+    { "title": "Раздел dev", "url": "/dev/", "hidden": true },
+    { "title": "Типографии", "url": "#typografy-block", "class": "link-primary", "_dismiss": true }
+  ],
+  "config": {
+    "base_url": "/"
+  },
+  "resource": {
+    "uri": "/",
+    "pagetitle": "Заголовок страницы",
+    "longtitle": "Заголовок страницы — Мой сайт",
+    "description": "Описание страницы",
+    "introtext": "Вступительный текст",
+    "content": "Основной контент",
+    "publishedon": 1710000000,
+    "createdon": 1710000000,
+    "editedon": 1710000000
+  },
+  "seo": {
+    "title": "Главная страница — Мой сайт",
+    "description": "Описание для поисковиков",
+    "keywords": "ключевые, слова, теги",
+    "robots": "index, follow",
+    "og_image": "/assets/img/og-image.jpg",
+    "canonical": ""
+  },
+  "contacts": {
+    "email": "info@mysite.com",
+    "phone_display": "+7 (123) 456-78-90",
+    "phone_link": "+71234567890",
+    "address": "г. Казань, ул. Примерная, д. 1",
+    "working_hours": "Пн-Пт: 9:00–18:00"
+  },
+  "social": {
+    "vk": "https://vk.com/mysite",
+    "telegram": "https://t.me/mysite",
+    "whatsapp": "https://wa.me/71234567890",
+    "youtube": ""
+  }
+}
